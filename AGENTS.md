@@ -66,4 +66,5 @@
 
 ## 子代理收尾規則（herdr）
 - 完成、失敗或阻斷任務後：(1) 把完整結果寫入派工指定的產出檔；(2) 依 `../skills/herdr/SKILL.md` 使用 herdr 回報 planner（pane 由派工訊息提供，不得寫死）；(3) 確認回報已記錄。
-- 完整規則見 `../AGENTS.md` §4.6；範本見 `../.claude/agents/herdr-worker.md`。
+- 完整規則見 `../AGENTS.md` §2.1「多代理協作」；範本見 `../.claude/agents/herdr-worker.md`。
+- 驗收：`../scripts/check-handoff.sh <phase 目錄>` 回 0。
